@@ -23,9 +23,9 @@
 
 ## Dave Bitter
 
-Dave bitter vertelde in zijn we love web over api integratie en de opkomst van ai voice interfaces. hij vertelde hier over de geschiedenis van voice herkenning en later liet hij een project zien waar hij en het bedrijf waar hij werkt aan heeft gewerkt dat project was een ai chat bot waarmee je door middel van een voice interface mee praat 
+- Dave bitter vertelde in zijn we love web over api integratie en de opkomst van ai voice interfaces. hij vertelde hier over de geschiedenis van voice herkenning en later liet hij een project zien waar hij en het bedrijf waar hij werkt aan heeft gewerkt dat project was een ai chat bot waarmee je door middel van een voice interface mee praat 
 
-Wat heb ik hiervan geleerd: hoe je op allerlei manieren api kunt gebruiken om bijv. zelf zulke chat bots te maken  hij liet ook een stukje code zien van een speechrecognition web api en eentje van speechsynthesis web api 
+- Wat heb ik hiervan geleerd: hoe je op allerlei manieren api kunt gebruiken om bijv. zelf zulke chat bots te maken  hij liet ook een stukje code zien van een speechrecognition web api en eentje van speechsynthesis web api 
 
 ![IMG_5536](https://github.com/user-attachments/assets/d0cad724-d37e-46eb-ab5d-ccf6de6f41c6)
 ![IMG_5537](https://github.com/user-attachments/assets/cd461998-8834-493f-8151-dce19bf5f98a)

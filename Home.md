@@ -29,3 +29,43 @@
 
 ![IMG_5536](https://github.com/user-attachments/assets/d0cad724-d37e-46eb-ab5d-ccf6de6f41c6)
 ![IMG_5537](https://github.com/user-attachments/assets/cd461998-8834-493f-8151-dce19bf5f98a)
+
+
+
+
+polypaine founder 
+- eerste site heeft hij gemaakt met microsoft front page
+- 12 jaar oud maakte hij voor het eest geld door ad banners
+- 16-30 jaar begon hij websites voor andere te bouwen (niet perse trots op die tijd maar veel vlieguren gemaakt)
+- mobile web bestond sinds de iphone was gekomen en toen kwam de term responsive design 
+- tool bouwen "tools voor mijn eigen werk" (om werk makkelijker te maken)
+- trimage image compressor gemaakt (python)
+- f-lux tool die je scherm geler maakt naarmate de dag 
+- fromscratch
+- stijgende complexiteit heeft hem stap voor stap geholpen om steeds complexere en moeilijkere projecten te maken
+- door het hebben van bedrijven vroeger en na een periode goed gefocused te werk gegaan met polypane heeft hij polypane in 2019 kunnnen lanceren
+- hij bouwde zijn eigen browser in een browser en zijn eigen inspecteren
+
+techniek
+- electron
+- react
+- veel javascript
+- 
+
+
+communicatie
+- react state
+- inter process communication (ipc)
+- message bus 
+- message ports
+- chrome devtools protocol 
+
+tijd voor side-projects?
+nee niet echt maar wel voor nieuwe technieken toepassen voor een nieuw project 
+- superposition.design
+- fixa11y.com
+- polypane.cloud
+
+side-project
+- doe/begin side projects te maken het helpt om te oefenen en uit te vinden wat je leuk vind het helpt met je carriere je loopt vast in jou manier van werken en doen want je kan je manier veranderen door nieuwe inzichten toe te passen side projects zijn BELANGRIJK!!!
+

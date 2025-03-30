@@ -69,3 +69,22 @@ nee niet echt maar wel voor nieuwe technieken toepassen voor een nieuw project
 side-project
 - doe/begin side projects te maken het helpt om te oefenen en uit te vinden wat je leuk vind het helpt met je carriere je loopt vast in jou manier van werken en doen want je kan je manier veranderen door nieuwe inzichten toe te passen side projects zijn BELANGRIJK!!!
 
+
+
+
+
+
+we love web over toegankelijkheid 
+
+- hoeveel mensen hebben een beperking:
+100% heeft een beperking 
+bijv een motorische een cognitief en een visueel etc 
+
+gebruik correcte html 
+correcte koppen structuur gebruiken 
+
+gebruik goede focus styles 
+
+gebruik goede contrast 
+
+makkelijkste manier om accesibility te testen is gewoon door je website tabben 
